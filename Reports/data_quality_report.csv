@@ -1,0 +1,10 @@
+Metric,Value
+Original Rows,36
+Original Columns,7
+Duplicate Records Removed,2
+Missing Amounts Handled,4
+Invalid Dates Removed,0
+Final Cleaned Rows,34
+Final Cleaned Columns,6
+Remaining Missing Values,0
+Remaining Duplicate Records,0
